@@ -5,3 +5,8 @@ Pillow
 pypdf
 PyMuPDF
 xlrd
+customtkinter
+bibtexparser
+rispy
+python-docx
+supabase

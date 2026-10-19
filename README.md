@@ -23,6 +23,7 @@ The software integrates bibliographic file importation, metadata harmonization, 
 - Export of cleaned datasets and audit tables
 - Bibliometric dataset preparation for selected workflows
 - Multilingual interface: English, Portuguese, and Spanish
+- Optional cloud-based collaboration and an independent bibliometrics module in the current development source (not part of the original quantitative validation)
 
 ## Supported databases and recognized import formats
 
@@ -53,30 +54,27 @@ BioReviewPy attempts to identify the source database and compatible file structu
 
 ## Current version
 
-Current development version: **0.24.4**
+Current source version: **0.30.42** (October 2026)
 
-BioReviewPy is under active development. The version used in scientific validation and the corresponding archived release should be cited to ensure reproducibility.
+BioReviewPy is under active development. Versions used for software demonstrations and for quantitative validation must be distinguished.
 
 ## Installation
 
-BioReviewPy can be run directly from the Python source file.
+BioReviewPy v0.30.42 can be run directly from the Python source file on Windows. The primary GUI entry point is `BioReviewPy.pyw`; `BioReviewPy.py` remains a compatibility launcher.
 
 ```bash
 pip install -r requirements.txt
-python BioReviewPy.py
+python BioReviewPy.pyw
 ```
 
-Some import formats use optional local components or libraries. In particular, PDF extraction requires `pypdf` or PyMuPDF, and legacy `.xls` files may require `xlrd` or a local LibreOffice installation.
+The GUI requires a Python installation with Tkinter support. Cloud functionality requires an internet connection and an authorized project account; source availability does not guarantee backend access. Some import formats use optional local components or libraries. In particular, PDF extraction requires `pypdf` or PyMuPDF, and legacy `.xls` files may require `xlrd` or a local LibreOffice installation.
 
-## Citation
+## Citation and validation status
 
-If you use BioReviewPy in research, please cite the archived software release:
+For reproducible scholarly use, cite the exact software version used in your study. The current source release in this repository is **BioReviewPy v0.30.42**. Citation metadata are provided in [`CITATION.cff`](CITATION.cff); a version-specific Zenodo DOI for v0.30.42 has not yet been assigned.
 
-**Martins dos Santos, R. (2026). BioReviewPy (Version 0.24.4) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22865427**
+The quantitative duplicate-detection validation reported in the associated manuscript was carried out with the earlier, archived **v0.23.1** release: https://doi.org/10.5281/zenodo.22865556. Those performance estimates have **not** been independently established for v0.30.42.
 
-DOI (all versions): **10.5281/zenodo.22865427**
-
-Citation metadata are also provided in [`CITATION.cff`](CITATION.cff).
 
 ## License
 

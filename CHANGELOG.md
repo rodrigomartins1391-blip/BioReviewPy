@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.30.42] - 2026-10-18
+
+### Changed
+- Published the v0.30.42 application as the primary `BioReviewPy.pyw` GUI source.
+- Retained `BioReviewPy.py` as a compatibility launcher.
+- Updated English labels in bibliographic classification and exclusion-reason functionality in the supplied release.
+- Updated dependency, installation, version, and citation documentation.
+- The supplied source includes offline screening, cloud collaboration, and an independent bibliometrics module.
+
+### Validation status
+- Quantitative duplicate-detection metrics reported in the associated manuscript belong to the archived v0.23.1 validation. This version has not been separately validated for metric equivalence.
+
 All notable changes to BioReviewPy will be documented in this file.
 
 ## [0.24.4] - 2026-09-27
