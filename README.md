@@ -1,6 +1,6 @@
 # BioReviewPy
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22865427.svg)](https://doi.org/10.5281/zenodo.22865427)
+> **Current development release: BioReviewPy v0.30.42.** A version-specific Zenodo DOI has not yet been assigned. The previously validated v0.23.1 release remains archived separately.
 
 **BioReviewPy** is an open-source Python application designed to support bibliographic data management and screening workflows in biomedical systematic reviews and evidence-synthesis projects.
 
