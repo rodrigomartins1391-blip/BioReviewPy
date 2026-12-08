@@ -73,7 +73,11 @@ The GUI requires a Python installation with Tkinter support. Cloud functionality
 
 For reproducible scholarly use, cite the exact software version used in your study. The current source release in this repository is **BioReviewPy v0.30.42**. Citation metadata are provided in [`CITATION.cff`](CITATION.cff); a version-specific Zenodo DOI for v0.30.42 has not yet been assigned.
 
-The quantitative duplicate-detection validation reported in the associated manuscript was carried out with the earlier, archived **v0.23.1** release: https://doi.org/10.5281/zenodo.22865556. Those performance estimates have **not** been independently established for v0.30.42.
+### Scope of the duplicate-detection benchmark
+
+The original v0.23.1 benchmark used 1,835 records from five bibliographic databases. Two reviewers independently classified the records, and their consensus served as the reference. The reported confusion matrix (975 true positives, 46 false positives, 4 false negatives and 810 true negatives) describes the final deduplication workflow, including manual confirmation of five flagged records. The benchmark does not measure screening, classification, collaboration or bibliometric functionality.
+
+For a version-to-version comparison, retain the software commit, input exports, matching settings, record-level decisions and any manual adjudications. A repeat run on the same dataset tests reproducibility on that dataset. Independent evaluation requires separate data.
 
 
 ## License
