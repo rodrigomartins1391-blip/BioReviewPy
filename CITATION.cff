@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the exact BioReviewPy version used in your research. This record identifies the current GitHub source; its version-specific Zenodo DOI is pending."
+message: "Please cite the exact BioReviewPy version used in your research. This record describes BioReviewPy v0.30.42."
 title: "BioReviewPy"
 type: software
 authors:
@@ -7,6 +7,7 @@ authors:
     given-names: "Rodrigo"
     email: "rodrigoms13@hotmail.com"
 version: "0.30.42"
+doi: "10.5281/zenodo.23462602"
 date-released: 2026-10-18
 repository-code: "https://github.com/rodrigomartins1391-blip/BioReviewPy"
 url: "https://github.com/rodrigomartins1391-blip/BioReviewPy"
