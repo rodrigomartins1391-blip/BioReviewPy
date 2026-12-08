@@ -1,6 +1,6 @@
 # BioReviewPy
 
-> **Current development release: BioReviewPy v0.30.42.** A version-specific Zenodo DOI has not yet been assigned. The previously validated v0.23.1 release remains archived separately.
+> **Current development release: BioReviewPy v0.30.42.** The version-specific archive link is pending verification. The previously validated v0.23.1 release remains archived separately.
 
 **BioReviewPy** is an open-source Python application designed to support bibliographic data management and screening workflows in biomedical systematic reviews and evidence-synthesis projects.
 
@@ -71,7 +71,7 @@ The GUI requires a Python installation with Tkinter support. Cloud functionality
 
 ## Citation and validation status
 
-For reproducible scholarly use, cite the exact software version used in your study. The current source release in this repository is **BioReviewPy v0.30.42**. Citation metadata are provided in [`CITATION.cff`](CITATION.cff); a version-specific Zenodo DOI for v0.30.42 has not yet been assigned.
+For reproducible scholarly use, cite the exact software version used in your study. The current source release in this repository is **BioReviewPy v0.30.42**. Citation metadata are provided in [`CITATION.cff`](CITATION.cff); the version-specific archive link is pending verification.
 
 ### Scope of the duplicate-detection benchmark
 
@@ -79,6 +79,12 @@ The original v0.23.1 benchmark used 1,835 records from five bibliographic databa
 
 For a version-to-version comparison, retain the software commit, input exports, matching settings, record-level decisions and any manual adjudications. A repeat run on the same dataset tests reproducibility on that dataset. Independent evaluation requires separate data.
 
+
+### Archive a release
+
+Check Zenodo for an existing record for the exact version before creating another deposit. Verify the version shown on the record and compare the archived files with the corresponding GitHub tag or commit. Use the version-specific DOI in the manuscript and citation metadata.
+
+If the version is not archived, connect the repository to Zenodo before publishing a new GitHub release from the intended commit. For an already published GitHub release without a Zenodo record, use the manual software deposit workflow when appropriate. See the [Zenodo software archiving guide](https://help.zenodo.org/docs/github/).
 
 ## License
 
