@@ -1,6 +1,6 @@
 # BioReviewPy
 
-> **Current development release: BioReviewPy v0.30.42.** The version-specific archive link is pending verification. The previously validated v0.23.1 release remains archived separately.
+> **Current development release: BioReviewPy v0.30.42.** See the [GitHub v0.30.42 tag](https://github.com/rodrigomartins1391-blip/BioReviewPy/tree/v0.30.42) and the [Zenodo record labeled v0.30.42](https://doi.org/10.5281/zenodo.23462602). The previously validated v0.23.1 release remains archived separately.
 
 **BioReviewPy** is an open-source Python application designed to support bibliographic data management and screening workflows in biomedical systematic reviews and evidence-synthesis projects.
 
@@ -71,7 +71,7 @@ The GUI requires a Python installation with Tkinter support. Cloud functionality
 
 ## Citation and validation status
 
-For reproducible scholarly use, cite the exact software version used in your study. The current source release in this repository is **BioReviewPy v0.30.42**. Citation metadata are provided in [`CITATION.cff`](CITATION.cff); the version-specific archive link is pending verification.
+For reproducible scholarly use, cite the exact software version used in your study. The current source release in this repository is **BioReviewPy v0.30.42**. Citation metadata are provided in [`CITATION.cff`](CITATION.cff); the corresponding Zenodo record lists v0.30.42 (DOI: 10.5281/zenodo.23462602). Archive contents should be checked against the GitHub tag before claiming an exact match.
 
 ### Scope of the duplicate-detection benchmark
 
